@@ -1,0 +1,10 @@
+*.sql
+.env*
+config/database.php
+storage/logs/*
+bootstrap/cache/*
+node_modules/
+vendor/
+.DS_Store
+.idea/
+.vscode/
